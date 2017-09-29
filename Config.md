@@ -1,4 +1,4 @@
-all config-vars are loaded from appConfig.js which loads defaults per config-module (based on NODE_ENV)
+> all config-vars are loaded from appConfig.js which loads defaults per config-module (based on NODE_ENV)
 
 ### Config-Hierarchy - TBC
 1. __command-line injected env vars__  
