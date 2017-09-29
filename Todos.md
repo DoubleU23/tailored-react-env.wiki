@@ -1,12 +1,13 @@
-## roadmap/todos
+
 * [ ] updrade depreacated packages (tryout "greenkeeper")  
 * [ ] add Heroku ProcFile + deployment of boilerplate showcase
 * [ ] refactor itemList (+styling)  
 * [ ] refactor routes (Routes.js should export object typed route tree)  
 * [ ] add mobx-router + routeTransitions (+ loading screen)  
 * [ ] HMR injection for stylus changes  
-* [ ] setup dynamic import path for webpack (babel)  
-  * [ ] /stack/lib(/components) - for reusable Components and react-env related utils (like ConfirmationDialog)  
+* [ ] stack/lib for reusable Components and Decorators Helpers and Utils
+  * [ ] setup dynamic import path for webpack (babel)  
+  * [ ] /stack/lib(/components) -  (like ConfirmationDialog)  
   * f.e.: `import '/compontents/PATH/FILENAME'`  
     => should search in more paths ['/app/js/components', '/stack/lib/compontents']  
 * [ ] Documentation (try [Slate](https://github.com/lord/slate) or similar tools)  
@@ -20,7 +21,6 @@
 * [ ] LOCALIZATION
   * [ ] translate content for DE/EN
   * [ ] MessageStore: take default language of browser  
-* [ ] (maybe) add [mobx-router](https://github.com/kitze/mobx-router)  
 * [x] [config hierarchy](#config-hierarchy)  
   * [ ] enhancement, testing, ...
 * [ ] fix routing for static build  
