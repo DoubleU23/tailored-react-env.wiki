@@ -10,6 +10,8 @@
   * f.e.: `import '/compontents/PATH/FILENAME'`  
     => should search in more paths ['/app/js/components', '/stack/lib/compontents']  
 * [ ] Documentation (try [Slate](https://github.com/lord/slate) or similar tools)  
+  * [ ] wiki page structure...
+  * [ ] local wiki handling
 * [ ] fix process.env.BUILD_STATIC and its relation to NODE_ENV  
   * [ ] refactor ConfirmationDiaglog again (canCancel + buttonLabels)  
   * [ ] bundle "UI Components" in ONE Component which is rendered in <App />  
