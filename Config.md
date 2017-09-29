@@ -1,5 +1,3 @@
-## Config
-
 all config-vars are loaded from appConfig.js which loads defaults per config-module (based on NODE_ENV)
 
 ### Config-Hierarchy - TBC
