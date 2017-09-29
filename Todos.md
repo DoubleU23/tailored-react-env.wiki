@@ -1,5 +1,6 @@
-
-* [ ] updrade depreacated packages (tryout "greenkeeper")  
+* [ ] upgrading
+  * [ ] updrade depreacated packages (tryout "greenkeeper")  
+  * [ ] integrate [David-DM](https://david-dm.org/) patch(es)  
 * [ ] add Heroku ProcFile + deployment of boilerplate showcase
 * [ ] refactor itemList (+styling)  
 * [ ] refactor routes (Routes.js should export object typed route tree)  
