@@ -1,5 +1,3 @@
-## KNOWN ISSUES
-
 ### ESLINT
 
 __ESLINT - versioning__
