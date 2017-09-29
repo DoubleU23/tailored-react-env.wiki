@@ -1,4 +1,4 @@
-## NPM Scripts
+#### NPM Scripts
 
 * `start` - start app in development mode
 * `build` - build app and start production server
@@ -10,7 +10,7 @@
 also supports [husky](https://www.npmjs.com/package/husky) git hooks
 * `precommit` -> lint code (app + stack)
 
-## Gulp Tasks
+#### Gulp Tasks
 
 * `gulp clean` - cleans `/build` and `/__coverage__`
 * `gulp lint`  - lints based on env (isDevelopment ? lint:app)
