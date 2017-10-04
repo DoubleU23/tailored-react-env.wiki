@@ -12,15 +12,15 @@ also supports [husky](https://www.npmjs.com/package/husky) git hooks
 
 #### Gulp Tasks
 
-* `gulp clean` - cleans `/build` and `/__coverage__`
-* `gulp lint`  - lints based on env (isDevelopment ? lint:app)
-  * `gulp lint:app` - lints app code only
-  * `gulp lint:all` - also lints stack code
-* `gulp karma`
+* `webpack`
+  * __development:__ compile webpack instance, start dev-server, start HMR server  
+  * __production:__ build app and start server  
+* `clean` - cleans `/build` and `/__coverage__`
+* `lint`  - lints based on env (isDevelopment ? lint:app)
+  * `lint:app` - lints app code only
+  * `lint:all` - also lints stack code
+* `karma`
   * code-coverage (instanbul-instrumenter)
   * integration tests
       * TEST/TRAVIS/CI - PhantomJs
       * other env - Firefox and Chrome
-* webpack
-  * __development:__ compile webpack instance, start dev-server, start HMR server
-  * __production:__ build app and start server
